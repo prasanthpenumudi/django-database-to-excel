@@ -45,10 +45,15 @@ Working:-
 Setup & Run:-
 
 git clone https://github.com/YOUR_USERNAME/django-database-to-excel.git
+
 cd django-database-to-excel
+
 pip install -r requirements.txt
+
 python manage.py migrate
+
 python manage.py runserver
+
 
 
 Open in browser:
