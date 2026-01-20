@@ -47,10 +47,9 @@ The file is downloaded through the browser
 📦 Installation & Setup
 
 1️⃣ Clone the Repository
-'''
+
 git clone https://github.com/YOUR_USERNAME/django-database-to-excel.git
 cd django-database-to-excel
-'''
 
 2️⃣ Install Dependencies
 pip install -r requirements.txt
